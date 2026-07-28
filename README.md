@@ -3,7 +3,8 @@
 Senior DevOps Engineer | Platform Automation<br>
 [LinkedIn](https://www.linkedin.com/in/edoardodimatteo/) ·
 [GitHub](https://github.com/edimatt)<br>
-[![Build PDFs](https://github.com/edimatt/curriculum/actions/workflows/build.yml/badge.svg)](https://github.com/edimatt/curriculum/actions/workflows/build.yml)
+
+[![Build PDFs](https://github.com/edimatt/cv-as-code/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/edimatt/cv-as-code/actions/workflows/build.yml)
 
 This repository is the source of truth for my professional CV and cover
 letters. It treats career documents like software: content is structured as
