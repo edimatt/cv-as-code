@@ -1,0 +1,29 @@
+#:schema https://raw.githubusercontent.com/xrsl/nabcv/v0.1.0/schema/schema.json
+
+[letter.sender]
+name     = "John Doe"
+phone    = "+41 00 000 00 00"
+email    = "candidate@example.invalid"
+linkedin = "johndoe"
+
+[letter.recipient]
+name    = "Hiring Manager"
+company = "Example Engineering GmbH"
+address = "Example Street 1, 0000 Example City"
+
+[letter.metadata]
+date = "auto"
+
+[letter.content]
+subject    = "Senior Software Engineer — Portfolio Example"
+salutation = "Dear Hiring Manager"
+closing    = "Kind regards"
+
+[[letter.content.body]]
+paragraph = "This public example demonstrates a concise cover letter for a Senior Software Engineer position. It describes experience building distributed systems, working with legacy codebases, and writing clear postmortems. The details are intentionally fictional and are provided solely to illustrate the document template."
+
+[[letter.content.body]]
+paragraph = "In this fictional example, the candidate has led platform engineering efforts that reduced deployment times and operational interruptions. The candidate is comfortable across the stack and in cloud environments, with practical experience in observability, reliability, and maintaining legacy systems."
+
+[[letter.content.body]]
+paragraph = "The example is aimed at an engineering culture where reliability is taken seriously and heroics are not considered sustainable. It highlights thorough code review, responsible on-call participation, and clear documentation. All names, contact details, organisations, and application details in this file are fictional."

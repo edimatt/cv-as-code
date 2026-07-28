@@ -1,0 +1,20 @@
+# Generated documents and private build outputs
+*.pdf
+.generated/
+
+# Local secrets and environment configuration
+.env
+.env.*
+
+# Editor, operating-system, cache, and temporary files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.cache/
+*.log
+*.swp
+*.swo
+*~
+*.tmp
+*.temp

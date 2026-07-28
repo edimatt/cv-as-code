@@ -1,0 +1,63 @@
+name: Build PDFs
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+
+      - name: Install Typst
+        uses: typst-community/setup-typst@v5
+        with:
+          typst-version: 0.15.0
+
+      - name: Install just
+        uses: extractions/setup-just@v3
+
+      - name: Install system dependencies and fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes qpdf fonts-ibm-plex unzip
+          curl --fail --location \
+            --output "$RUNNER_TEMP/fontawesome-desktop.zip" \
+            "https://github.com/FortAwesome/Font-Awesome/releases/download/7.0.0/fontawesome-free-7.0.0-desktop.zip"
+          sudo install --directory /usr/local/share/fonts/fontawesome
+          sudo unzip -j "$RUNNER_TEMP/fontawesome-desktop.zip" "*/otfs/*.otf" \
+            -d /usr/local/share/fonts/fontawesome
+          fc-cache --force
+
+      - name: Verify fonts
+        run: |
+          typst fonts | grep --fixed-strings --line-regexp "IBM Plex Sans"
+          typst fonts | grep --fixed-strings --line-regexp "Font Awesome 7 Free"
+          typst fonts | grep --fixed-strings --line-regexp "Font Awesome 7 Free Solid"
+          typst fonts | grep --fixed-strings --line-regexp "Font Awesome 7 Brands"
+
+      - name: Build PDFs
+        run: |
+          just ats
+          just application
+
+      - name: Validate combined application
+        run: qpdf --check application.pdf
+
+      - name: Upload PDFs
+        uses: actions/upload-artifact@v6
+        with:
+          name: cv-pdfs
+          path: |
+            cv.pdf
+            cv-ats.pdf
+            letter.pdf
+            application.pdf
+          if-no-files-found: error

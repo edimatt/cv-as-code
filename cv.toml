@@ -1,0 +1,173 @@
+#:schema https://raw.githubusercontent.com/xrsl/nabcv/v0.1.0/schema/schema.json
+
+[cv]
+name     = "Edoardo Di Matteo"
+headline = "Senior DevOps Engineer | Platform Automation"
+location = "Switzerland"
+keywords = ["Kubernetes", "Linux", "CI/CD"]
+summary = "Senior DevOps Engineer with 18+ years of experience in Linux infrastructure, CI/CD, Python automation, Oracle, and enterprise data platforms within regulated banking environments."
+
+[[cv.profiles]]
+network = "LinkedIn"
+username = "edoardodimatteo"
+
+[[cv.profiles]]
+network = "GitHub"
+username = "edimatt"
+
+[[cv.skills]]
+group = "Platform Engineering / Infrastructure"
+items = ["Linux (RHEL ecosystem)", "Kubernetes", "Docker"]
+
+[[cv.skills]]
+group = "DevOps / Automation"
+items = ["Jenkins", "GitHub Actions", "Splunk", "SonarQube", "Control-M", "Ansible"]
+
+[[cv.skills]]
+group = "Programming"
+items = ["Python", "Bash", "C++", "Java", "git"]
+
+[[cv.skills]]
+group = "Data Platforms / Databases"
+items = ["PostgreSQL", "Oracle Database, PL/SQL", "Spark", "Hadoop"]
+
+[[cv.skills]]
+group = "Languages"
+items = ["Italian (Native)", "English (Professional)", "French (Professional)", "German (Professional)", "Spanish (Conversational)"]
+
+[[cv.experience]]
+company = "Cognizant"
+position = "Software Engineer, Automation (Client: Swiss Bank)"
+summary = "Engineered workflow automation and operational controls for an enterprise document archiving and processing platform."
+location = "Zurich, Switzerland"
+start_date = "2025-07"
+end_date = "present"
+
+highlights = [
+  "Developed Python API integrations with ticketing platforms to automate triage, routing, and assignment of incidents, supporting user-defined rules and human-in-the-loop approvals while reducing manual operational effort by 30%.",
+  "Monitored business-critical batch workloads, investigated failures, and performed recoveries to maintain service continuity.",
+  "Standardised repeatable troubleshooting, control, and service-restoration procedures.",
+  "Managed incidents and production changes within regulated operational and change-management processes."
+]
+
+[[cv.experience]]
+company = "Cognizant"
+position = "Infrastructure Engineer (Client: Swiss Bank)"
+summary = "Delivered infrastructure engineering and migration support for banking applications across Oracle, PeopleSoft, Java, and Linux-based environments."
+location = "Zurich, Switzerland"
+start_date = "2024-09"
+end_date = "2025-06"
+
+highlights = [
+  "Managed patching and upgrades of PeopleSoft, Linux systems, and Java libraries in response to vulnerability and compliance requirements.",
+  "Planned and executed the migration of a document archiving application, including software stack, data, and Linux server infrastructure.",
+  "Automated regulatory data archiving processes and supported migration to a new platform.",
+  "Contributed to platform stability and controlled change execution in a compliance-critical banking environment."
+]
+
+[[cv.experience]]
+company = "Cognizant"
+position = "DevOps Engineer, Oracle & Big Data (Client: Swiss Bank)"
+summary = "Delivered DevOps automation and data platform engineering across Oracle and Hadoop ecosystems in a regulated banking environment."
+location = "Zurich, Switzerland"
+start_date = "2018-08"
+end_date = "2024-07"
+highlights = [
+  "Implemented Jenkins and Docker based CI/CD pipelines with automated testing, quality gates, artifact management and controlled environment promotion, reducing manual effort and deployment errors.",
+  "Implemented anomaly detection for DWH data feeds using statistical and machine learning techniques to strengthen data quality controls.",
+  "Built Python-based platform tooling for data transfer and file compaction, improving platform stability and reducing operational overhead.",
+  "Designed and implemented an Oracle-to-Hadoop archiving solution, reducing storage footprint by 40 TB and saving approximately USD 300k annually.",
+  "Increased automated test coverage to 90% across critical components to reduce release risks and technical debt."
+]
+
+[[cv.experience]]
+company = "Cognizant"
+position = "Software Engineer, Oracle & PL/SQL (Client: Swiss Bank)"
+summary = "Delivered Oracle & PL/SQL engineering solutions focused on automation, deployment efficiency, data quality, and regulatory support."
+location = "Zurich, Switzerland"
+start_date = "2014-08"
+end_date = "2018-07"
+highlights = [
+ "Developed and enhanced business-critical enterprise solutions across application, infrastructure, and security-related domains.",
+ "Built a PL/SQL-based data anonymisation solution to support compliance requirements.",
+  "Developed an enterprise FX rates application supporting internal business processes.",
+ "Engineered virtual machine provisioning workflows to accelerate service delivery.",
+ "Built one-touch deployment processes and a framework for data acquisition, feed configuration, quality controls, and validation for regulatory workflows."
+]
+
+[[cv.experience]]
+company = "Accenture"
+position = "Database & Data Engineer"
+summary = "Delivered Oracle, Unix, data warehousing, and analytics solutions across banking, telecommunications, and energy sectors."
+location = "Italy"
+start_date = "2007-03"
+end_date = "2014-07"
+highlights = [
+  "Contributed to a Basel II risk computation platform for an Italian banking client, implementing LGD, EAD, and PD calculations across SAS, Oracle, and Unix environments.",
+  "Supported a campaign management platform for a major telecommunications client, covering Oracle database engineering, release preparation, performance tuning, configuration management, testing, and security controls.",
+  "Worked on an analytical engine for a leading Italian energy provider supporting OPR bidding strategy and production optimisation.",
+  "Supported Oracle and Unix data warehouse environments, including migration work, storage analysis, and SQL / PL/SQL optimisation.",
+  "Supported enterprise BI applications through database administration, operational automation, recovery procedures, and capacity planning."
+]
+
+[[cv.courses]]
+name = "Certified Kubernetes Application Developer"
+company = "The Linux Foundation"
+date = "2025"
+summary = ""
+
+[[cv.courses]]
+name = "Oracle AI Vector Search Certified Professional"
+company = "Oracle"
+date = "2025"
+summary = ""
+
+# [[cv.courses]]
+# name = "Oracle Cloud Infrastructure AI Foundations"
+# company = "Oracle"
+# date = "2025"
+# summary = ""
+
+# [[cv.courses]]
+# name = "Oracle Cloud Infrastructure Foundations"
+# company = "Oracle"
+# date = "2025"
+# summary = ""
+
+# [[cv.courses]]
+# name = "Databricks Lakehouse Fundamentals"
+# company = "Databricks"
+# date = "2025"
+# summary = ""
+
+[[cv.courses]]
+name = "Oracle PL/SQL Developer Certified Professional"
+company = "Oracle"
+date = "2017"
+summary = ""
+
+[[cv.courses]]
+name = "Oracle Performance Tuning Expert"
+company = "Oracle"
+date = "2013"
+summary = ""
+
+[[cv.courses]]
+name = "Oracle Database 11g Certified Professional"
+company = "Oracle"
+date = "2010"
+summary = ""
+
+# [[cv.courses]]
+# name = "ITIL v3"
+# company = "AXELOS"
+# date = "2010"
+# summary = ""
+
+[[cv.education]]
+summary = "Master’s Degree in Computer Engineering"
+company = "Second University of Naples"
+location = "Italy"
+start_date = "2006-01"
+end_date = "2006-12"
+highlights = []
