@@ -6,9 +6,6 @@ Senior DevOps Engineer | Platform Automation<br>
 
 [![Build PDFs](https://github.com/edimatt/cv-as-code/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/edimatt/cv-as-code/actions/workflows/build.yml)
 
-[Download the latest designed CV](https://github.com/edimatt/cv-as-code/releases/latest/download/cv.pdf) ·
-[Download the latest ATS-friendly CV](https://github.com/edimatt/cv-as-code/releases/latest/download/cv-ats.pdf)
-
 This repository is the source of truth for my professional CV and cover
 letters. It treats career documents like software: content is structured as
 data, presentation is defined in code, builds are reproducible, and every
@@ -17,6 +14,9 @@ change is version-controlled.
 The project is part of my engineering portfolio and reflects the same
 principles I apply to platform and infrastructure work: automation,
 repeatability, separation of concerns, and reliable delivery pipelines.
+
+[Download the latest designed CV](https://github.com/edimatt/cv-as-code/releases/latest/download/cv.pdf)<br>
+[Download the latest ATS-friendly CV](https://github.com/edimatt/cv-as-code/releases/latest/download/cv-ats.pdf)
 
 ---
 
