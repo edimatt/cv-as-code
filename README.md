@@ -6,6 +6,9 @@ Senior DevOps Engineer | Platform Automation<br>
 
 [![Build PDFs](https://github.com/edimatt/cv-as-code/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/edimatt/cv-as-code/actions/workflows/build.yml)
 
+[Download the latest designed CV](https://github.com/edimatt/cv-as-code/releases/latest/download/cv.pdf) ·
+[Download the latest ATS-friendly CV](https://github.com/edimatt/cv-as-code/releases/latest/download/cv-ats.pdf)
+
 This repository is the source of truth for my professional CV and cover
 letters. It treats career documents like software: content is structured as
 data, presentation is defined in code, builds are reproducible, and every
@@ -70,8 +73,9 @@ The main components are:
 - Deployment-time injection of private contact data without committing it to Git.
 - Automated cover-letter and CV assembly with qpdf.
 - Font verification for IBM Plex Sans and Font Awesome.
-- GitHub Actions builds on every push to `main`.
-- Generated PDFs are validated and published as workflow artifacts.
+- GitHub Actions builds on every push to `main` and every `v*` tag.
+- Generated CVs are published as versioned GitHub Releases with stable download
+  links.
 - Build outputs are excluded from version control.
 
 ## Requirements
@@ -157,18 +161,39 @@ just clean
 This removes PDF files from the project root only. PDFs in subdirectories are
 left untouched.
 
-## Continuous integration
+## Continuous integration and releases
 
-Every push to `main` triggers the public GitHub Actions build. It:
+Every push to `main` triggers the public GitHub Actions build. Tags beginning
+with `v` run the same pipeline and publish a release after validation. The
+pipeline:
 
 1. Installs Typst, `just`, qpdf, IBM Plex Sans, and Font Awesome.
 2. Verifies that the required fonts are visible to Typst.
 3. Builds the designed CV, ATS CV, cover letter, and combined application.
 4. Validates the combined PDF with qpdf.
-5. Uploads only the public-safe PDFs as the `cv-pdfs` workflow artifact.
+5. On a `v*` tag, creates a GitHub Release for that tag and marks it as the
+   latest release.
+6. Attaches only `cv.pdf` and `cv-ats.pdf` to tagged releases.
+
+To publish a new CV release, tag the commit that should be released and push
+the tag:
+
+```sh
+git tag v2026.08.10
+git push origin v2026.08.10
+```
+
+Normal pushes to `main` validate the documents but do not create releases.
+
+The release-specific URLs change with each build, but GitHub keeps these links
+fixed and redirects them to the newest published CVs:
+
+- [Designed CV](https://github.com/edimatt/cv-as-code/releases/latest/download/cv.pdf)
+- [ATS-friendly CV](https://github.com/edimatt/cv-as-code/releases/latest/download/cv-ats.pdf)
 
 GitHub Actions does not receive `CV_PHONE` or `CV_EMAIL`, build private CVs, or
-upload private documents. Private CVs are built locally only.
+publish private documents. Private CVs are built locally only. Cover letters
+and combined applications are validated in CI but are not release assets.
 
 ## Private data model
 
